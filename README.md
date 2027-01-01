@@ -1,5 +1,7 @@
 # CiteTrust Compliance MCP Server
 
+> CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. https://citetrust-app.cloud.run
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/KUSHALPURIRI7/citetrust-mcp)](https://github.com/KUSHALPURIRI7/citetrust-mcp/releases)
 
