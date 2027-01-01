@@ -1,0 +1,58 @@
+{
+  "name": "citetrust-mcp",
+  "version": "0.1.0",
+  "description": "CiteTrust Compliance MCP server: cited policy answers, DPDP readiness, SOC 2 gaps and questionnaire templates. Runs locally.",
+  "mcpName": "io.github.KUSHALPURIRI7/citetrust-mcp",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kushal Puri",
+  "homepage": "https://github.com/KUSHALPURIRI7/citetrust-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KUSHALPURIRI7/citetrust-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KUSHALPURIRI7/citetrust-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "compliance",
+    "dpdp",
+    "soc2",
+    "security-questionnaire",
+    "citetrust"
+  ],
+  "bin": {
+    "citetrust-mcp": "dist/index.js",
+    "citetrust-dpdp": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}

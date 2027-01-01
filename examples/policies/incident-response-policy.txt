@@ -1,0 +1,8 @@
+Incident Response Policy
+
+The company maintains a written incident response plan that is tested at least once a year through a tabletop exercise.
+Security incidents must be reported to the security owner within one hour of discovery.
+If a personal data breach affects customer data, affected customers are notified without undue delay.
+
+Backups of customer databases are taken daily and stored in a separate region.
+Backup restoration is tested every six months.

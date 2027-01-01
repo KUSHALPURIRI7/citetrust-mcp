@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.KUSHALPURIRI7/citetrust-mcp",
+  "title": "CiteTrust Compliance MCP Server",
+  "description": "Local compliance tools: cited policy answers, DPDP readiness, SOC 2 gaps, questionnaires.",
+  "version": "0.1.0",
+  "websiteUrl": "https://citetrust-app.cloud.run",
+  "repository": {
+    "url": "https://github.com/KUSHALPURIRI7/citetrust-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "citetrust-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
