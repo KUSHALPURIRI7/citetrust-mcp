@@ -4,6 +4,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/KUSHALPURIRI7/citetrust-mcp)](https://github.com/KUSHALPURIRI7/citetrust-mcp/releases)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kushalpuriri7-citetrust-mcp-8ecd04c3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kushalpuriri7-citetrust-mcp-8ecd04c3)
+
 
 A local [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI assistants (Claude Desktop, Cursor, VS Code, ChatGPT and other MCP clients) compliance tools in the style of [CiteTrust](https://citetrust-app.cloud.run):
 
