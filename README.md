@@ -229,6 +229,10 @@ npm test
 
 [`server.json`](server.json) follows the official MCP Registry schema (`2025-12-11`). See [PUBLISHING.md](PUBLISHING.md) for npm and registry publishing steps.
 
+## Glama listing
+
+See the [CiteTrust Compliance MCP Server on Glama](https://glama.ai/mcp/servers/KUSHALPURIRI7/citetrust-mcp) to browse the server's tools and check its quality score.
+
 ## Disclaimer
 
 This project provides general information only. It is **not legal advice**, not an audit, and not a SOC 2 attestation or certification. The DPDP and SOC 2 checks are keyword-based or self-reported aids and do not determine legal compliance. Consult a qualified professional for advice about your situation. SOC 2 is a trademark of the AICPA. The questionnaire templates are original and are not official SIG or CAIQ content; SIG is a trademark of Shared Assessments and CAIQ is published by the Cloud Security Alliance.
